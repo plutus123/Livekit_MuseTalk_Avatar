@@ -1,0 +1,33 @@
+# Compatible versions that work with both MuseTalk and LiveKit
+numpy>=1.26.0
+opencv-python>=4.8.0
+soundfile==0.12.1
+transformers>=4.30.0
+huggingface_hub>=0.20.0
+librosa>=0.10.0
+einops==0.8.1
+Pillow>=10.0.0
+
+# MuseTalk specific (optional for full functionality)
+# diffusers==0.30.2
+# accelerate==0.28.0
+# tensorflow==2.12.0
+# tensorboard==2.12.0
+# gradio==5.24.0
+
+# Utilities
+gdown
+requests
+imageio[ffmpeg]
+omegaconf
+ffmpeg-python
+moviepy
+
+# LiveKit Agent Dependencies
+livekit
+livekit-agents[openai]~=1.2  # OpenAI STT, TTS, and LLM support
+livekit-plugins-silero       # VAD
+livekit-plugins-noise-cancellation
+python-dotenv
+requests
+imageio[ffmpeg]
